@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Register | Taskly</title>
+    <link rel="stylesheet" href="css/auth.css" />
+    <script src="js/auth.js" defer></script>
+  </head>
+  <body>
+    <div class="auth-container">
+      <a href="index.html" class="logo">Taskly.</a>
+
+      <div class="auth-card">
+        <h1>Create an account</h1>
+        <p class="subtitle">Start organizing your tasks today.</p>
+
+        <form id="registerForm">
+          <div class="form-group">
+            <label for="username">Full Name</label>
+            <input
+              type="text"
+              id="username"
+              placeholder="Enter your name"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="registerEmail">Email Address</label>
+            <input
+              type="email"
+              id="registerEmail"
+              placeholder="Enter your email"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="registerPassword">Password</label>
+            <input
+              type="password"
+              id="registerPassword"
+              placeholder="Create a password"
+              minlength="6"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="confirmPassword">Confirm Password</label>
+            <input
+              type="password"
+              id="confirmPassword"
+              placeholder="Confirm your password"
+              minlength="6"
+              required
+            />
+          </div>
+
+          <p class="form-message" id="registerMessage"></p>
+
+          <button type="submit" class="auth-btn">Create Account</button>
+        </form>
+
+        <p class="auth-link">
+          Already have an account?
+          <a href="login.html">Login</a>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>
