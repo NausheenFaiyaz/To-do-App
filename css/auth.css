@@ -7,8 +7,8 @@
 
 body {
   min-height: 100vh;
-  background: #faf9fd;
-  color: #25223a;
+  background: #161616;
+  color: #e8e7f1;
 }
 
 .auth-container {
@@ -41,6 +41,7 @@ body {
 .auth-card h1 {
   font-size: 27px;
   margin-bottom: 10px;
+  color: #29243a;
 }
 
 .subtitle {
