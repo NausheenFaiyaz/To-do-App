@@ -252,6 +252,7 @@ input:focus-visible {
   grid-template-columns: auto auto;
   gap: 15px;
   margin-bottom: 25px;
+  color: #393047;
 }
 
 .user-card {
