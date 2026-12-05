@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="css/dashboard.css" />
+  </head>
+  <body>
+    <div class="todo-container">
+      <header class="dashboard-header">
+        <h1>Taskly</h1>
+        <div class="user-info">
+          <span class="current-user"></span>
+          <button class="logout-btn">Logout</button>
+        </div>
+      </header>
+
+      <div class="admin-view-toggle" hidden>
+        <button class="personal-view-btn">My Todos</button>
+        <button class="admin-view-btn">Admin Preview</button>
+      </div>
+
+      <div class="input-container">
+        <input
+          type="text"
+          placeholder="Enter your todo..."
+          class="todo-input"
+        />
+        <button class="addBtn">Add</button>
+      </div>
+
+      <section class="admin-preview-section" hidden>
+        <h2>Users</h2>
+
+        <div class="user-cards"></div>
+
+        <div class="selected-user-section" hidden>
+          <button class="back-btn">← Back to Users</button>
+          <h2 class="selected-user-name"></h2>
+        </div>
+      </section>
+
+      <ul class="todoList"></ul>
+    </div>
+    <script src="js/dashboard.js"></script>
+  </body>
+</html>
